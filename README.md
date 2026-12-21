@@ -4,6 +4,8 @@ This repository reproduces an FPGA architecture for detecting faults in simulate
 
 ## 复现结果
 
+[实验 1 · 软件故障检测基线](experiments/01-software-baseline.md)记录了独立运行的命令、检测指标、定点核对和 MUX4 漏检分析。
+
 使用 18 个健康工况校准包络和阈值，在 17 个健康工况、45 个故障工况上测试。每个测试工况包括四个节点，每节点 256 个样本。
 
 | 项目 | 实测复现结果 |
