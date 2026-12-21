@@ -1,0 +1,144 @@
+{
+  "source_tables": {
+    "B02_F2a.csv": {
+      "rows": 256,
+      "fields": 21,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "B02_F2b.csv": {
+      "rows": 256,
+      "fields": 4,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "B02_F3a.csv": {
+      "rows": 30,
+      "fields": 4,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "B02_F3b.csv": {
+      "rows": 5,
+      "fields": 10,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "B02_F4.csv": {
+      "rows": 310,
+      "fields": 3,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "B02_F5.csv": {
+      "rows": 8,
+      "fields": 4,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "B02_F6a.csv": {
+      "rows": 46,
+      "fields": 8,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "B02_F6b.csv": {
+      "rows": 186,
+      "fields": 2,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "B02_F7.csv": {
+      "rows": 10,
+      "fields": 10,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    }
+  },
+  "rendered_images": {
+    "B02_F1.png": {
+      "size_px": [
+        3900,
+        2220
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F2a.png": {
+      "size_px": [
+        1890,
+        1560
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F2b.png": {
+      "size_px": [
+        1890,
+        1560
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F3a.png": {
+      "size_px": [
+        1890,
+        1560
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F3b.png": {
+      "size_px": [
+        1890,
+        1560
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F4.png": {
+      "size_px": [
+        3780,
+        1590
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F5a.png": {
+      "size_px": [
+        1890,
+        1560
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F5b.png": {
+      "size_px": [
+        1890,
+        1560
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F6a.png": {
+      "size_px": [
+        1890,
+        1530
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F6b.png": {
+      "size_px": [
+        1890,
+        1560
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F7a.png": {
+      "size_px": [
+        1890,
+        1560
+      ],
+      "same_size_as_archive": true
+    },
+    "B02_F7b.png": {
+      "size_px": [
+        1890,
+        1560
+      ],
+      "same_size_as_archive": true
+    }
+  }
+}

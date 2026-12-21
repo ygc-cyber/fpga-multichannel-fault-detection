@@ -1,0 +1,13 @@
+tokens,outputs,errors,first_accept,last_accept,last_out,stalls,cycles,architecture,channels,backpressure,elastic_enabled,permuted_channel_order,expected_records,dropped_records,cycles_to_last_input,cycles_to_last_output,mean_terminal_latency_cycles,max_terminal_latency_cycles,min_terminal_latency_cycles,fault_outputs,throughput_samples_per_cycle,verification_status
+63488,62,0.0,1,63488,63491,0,63494,Elastic,4,False,True,False,62,0,63488,63491,3.0,3.0,3.0,39,1.0,"All record scores, site tags, flags and blocked-output stability verified"
+63488,62,0.0,1,253949,253953,190461,253956,Serial,4,False,True,False,62,0,253949,253953,4.0,4.0,4.0,39,0.25000295334890077,"All record scores, site tags, flags and blocked-output stability verified"
+63488,62,0.0,1,63488,63491,0,63494,Elastic,8,False,True,False,62,0,63488,63491,3.0,3.0,3.0,39,1.0,"All record scores, site tags, flags and blocked-output stability verified"
+63488,62,0.0,1,253949,253953,190461,253956,Serial,8,False,True,False,62,0,253949,253953,4.0,4.0,4.0,39,0.25000295334890077,"All record scores, site tags, flags and blocked-output stability verified"
+63488,62,0.0,1,63488,63491,0,63494,Elastic,16,False,True,False,62,0,63488,63491,3.0,3.0,3.0,39,1.0,"All record scores, site tags, flags and blocked-output stability verified"
+63488,62,0.0,1,253949,253953,190461,253956,Serial,16,False,True,False,62,0,253949,253953,4.0,4.0,4.0,39,0.25000295334890077,"All record scores, site tags, flags and blocked-output stability verified"
+63488,62,0.0,1,63488,63491,0,63494,Elastic,32,False,True,False,62,0,63488,63491,3.0,3.0,3.0,39,1.0,"All record scores, site tags, flags and blocked-output stability verified"
+63488,62,0.0,1,253949,253953,190461,253956,Serial,32,False,True,False,62,0,253949,253953,4.0,4.0,4.0,39,0.25000295334890077,"All record scores, site tags, flags and blocked-output stability verified"
+63488,62,0.0,1,63578,63581,90,63584,Elastic,16,True,True,False,62,0,63578,63581,4.451612903225806,26.0,3.0,39,0.9985844159929536,"All record scores, site tags, flags and blocked-output stability verified"
+63488,62,0.0,1,254053,254066,190565,254069,Serial,16,True,True,False,62,0,254053,254066,6.596774193548387,17.0,4.0,39,0.24990061128977026,"All record scores, site tags, flags and blocked-output stability verified"
+63488,47,,1,63488,63491,0,63991,Elastic,16,True,False,False,62,15,63488,63491,,,,31,1.0,Transfer-count ablation; fault flags and terminal latency are not matched after output loss
+63488,62,0.0,1,63520,63523,32,63526,Elastic,16,True,True,True,62,0,63520,63523,3.9838709677419355,16.0,3.0,39,0.9994962216624685,"All record scores, site tags, flags and blocked-output stability verified"

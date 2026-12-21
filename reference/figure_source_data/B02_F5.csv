@@ -1,0 +1,9 @@
+channels,architecture,per_channel_Msamples_s_at100MHz,first_batch_latency_us_at100MHz
+4,Elastic,25.0,10.27
+4,Serial,6.250073833722518,40.97
+8,Elastic,12.5,20.51
+8,Serial,3.125036916861259,81.93
+16,Elastic,6.25,40.99
+16,Serial,1.5625184584306295,163.85
+32,Elastic,3.125,81.95
+32,Serial,0.7812592292153148,327.69

@@ -1,0 +1,232 @@
+{
+  "archive_integer_check": {
+    "elastic_c4_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c4_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c8_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c8_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c16_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c16_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c32_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c32_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c16_stall1_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c16_stall1_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c16_stall1_e0_p0": {
+      "records": 47,
+      "fault_outputs": 31,
+      "integer_reference_matches": true
+    },
+    "elastic_c16_stall1_e1_p1": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    }
+  },
+  "threshold_sum_codes": 94568,
+  "fresh_integer_check": {
+    "elastic_c4_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c4_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c8_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c8_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c16_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c16_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c32_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c32_stall0_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c16_stall1_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "serial_c16_stall1_e1_p0": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    },
+    "elastic_c16_stall1_e0_p0": {
+      "records": 47,
+      "fault_outputs": 31,
+      "integer_reference_matches": true
+    },
+    "elastic_c16_stall1_e1_p1": {
+      "records": 62,
+      "fault_outputs": 39,
+      "integer_reference_matches": true
+    }
+  },
+  "rtl_description_comparison": {
+    "rows": 12,
+    "fields": 1,
+    "max_abs_difference": 0.0,
+    "mismatches": [
+      [
+        12,
+        "verification_status",
+        "Transfer-count ablation; fault flags and terminal latency are not matched after output loss",
+        "Transfer-count ablation; flags and terminal latency not matched after output loss"
+      ]
+    ]
+  },
+  "fresh_vs_archive_comparisons": {
+    "rtl_metrics.csv": {
+      "rows": 12,
+      "fields": 22,
+      "max_abs_difference": 5.551115123125783e-17,
+      "mismatches": []
+    },
+    "elastic_c4_stall0_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "serial_c4_stall0_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "elastic_c8_stall0_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "serial_c8_stall0_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "elastic_c16_stall0_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "serial_c16_stall0_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "elastic_c32_stall0_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "serial_c32_stall0_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "elastic_c16_stall1_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "serial_c16_stall1_e1_p0_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "elastic_c16_stall1_e0_p0_outputs.csv": {
+      "rows": 47,
+      "fields": 5,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "elastic_c16_stall1_e1_p1_outputs.csv": {
+      "rows": 62,
+      "fields": 7,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "elastic_c16_stall1_e1_p0_trace.csv": {
+      "rows": 5000,
+      "fields": 8,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    },
+    "synthesis_metrics.csv": {
+      "rows": 10,
+      "fields": 10,
+      "max_abs_difference": 0.0,
+      "mismatches": []
+    }
+  }
+}

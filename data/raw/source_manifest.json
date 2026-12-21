@@ -1,0 +1,574 @@
+{
+  "repository": "https://github.com/TIES-Lab/AMS-Anomaly_dataset",
+  "commit": "c417543f5d29f932105b9f35fb8b1ce04891e693",
+  "attribute": "Public circuit-simulation waveforms; not measurements made in this study",
+  "selected": [
+    {
+      "relative_path": "ADC/RAW/NON-Anomalous/Non_anomalous.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/NON-Anomalous/Non_anomalous.csv",
+      "bytes": 277721,
+      "sha256": "09a20f59ea8adcff8d12877fe7c399db86ea6f0f8f6c11e6cbd7b0cf31960d9f",
+      "github_blob_sha": "239a9d9be9b55c519db4b97abd4d57b28affc49f"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbit/100000.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbit/100000.csv",
+      "bytes": 276091,
+      "sha256": "f5fc3f64985823b616289ed407c0bd9264642f6cdeb1cc10779420cd3659c9b0",
+      "github_blob_sha": "655bf310c6bf7d47d4aadcb8f13466fd10ee4886"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbit/10000ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbit/10000ohm.csv",
+      "bytes": 276386,
+      "sha256": "9349f5031807ed5eb05ddb2ea8106344955596d522493a7e6c3fac5480768a7b",
+      "github_blob_sha": "4beaa3b919f40161289c575c6db8e8c6200f0acd"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbit/1000ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbit/1000ohm.csv",
+      "bytes": 258028,
+      "sha256": "e41fcbf3c7562d013524a4dc75deb39a84b55f7603486d41bb0d9347d7bbc68f",
+      "github_blob_sha": "babbd1cfb97cc90a54266b8855a9cbb2711c4c3e"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbit/100M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbit/100M.csv",
+      "bytes": 225606,
+      "sha256": "2cb1b0147652011acdbbf530eed26b39f431f6ebc6927f96863c5221702e7018",
+      "github_blob_sha": "54fca961028df8299906d458a5f3994ea74d746a"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbit/100ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbit/100ohm.csv",
+      "bytes": 257370,
+      "sha256": "a8b4e8338f4328c81a3a217fdc912d5478df3a71fe133ea7909e1362f440adf6",
+      "github_blob_sha": "ffe64031574de47c9a1f0fb0b34fc27637119bf8"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbit/10M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbit/10M.csv",
+      "bytes": 225730,
+      "sha256": "db9c927acf63aaf9249d68d895f0756e67518aba27a5df632d2c0414f39bfdb6",
+      "github_blob_sha": "086e5d969f47240fcec7f755f76510023200d1a1"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbit/1G.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbit/1G.csv",
+      "bytes": 224359,
+      "sha256": "a331951a5c2b64b1ecdcb8144f75632d498946eadc9ea476533f850feeac832a",
+      "github_blob_sha": "795aa6576a976ba2d5f0c8ca5e92b06a6e3d3b96"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbit/1M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbit/1M.csv",
+      "bytes": 241759,
+      "sha256": "c048e7e3fd67fae7f12cdddf86f13a01c7b1912965801218eb3535866c9851a5",
+      "github_blob_sha": "4afe8bc223f3cb2ddc02d85cb6694df007c9695b"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbit/5ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbit/5ohm.csv",
+      "bytes": 26062293,
+      "sha256": "b5543035fd61b10bfc72a6705edf114ed4ec6c8aa107b4002ef0adc0df1ad726",
+      "github_blob_sha": "a688f92a5a560244964e5869026a9ef0b6dfc6be"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbitmux/100000.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbitmux/100000.csv",
+      "bytes": 285890,
+      "sha256": "ad9c16d943eaafdbe3bee554b3d8af36aeee0073f8dd448f658565496b3ba66f",
+      "github_blob_sha": "cc51aad27986be8264752cc8b43bcf6ce1c144fa"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbitmux/10000ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbitmux/10000ohm.csv",
+      "bytes": 279340,
+      "sha256": "36ffd07265b711814623e98bdaf08e944de3732c609615e98c06a84963536cc7",
+      "github_blob_sha": "54c5a3863b42edcf2e8007134b8f4e5705669f7f"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbitmux/1000ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbitmux/1000ohm.csv",
+      "bytes": 275022,
+      "sha256": "d01bea4f74a22013011ccfc5ed4b48f8e178b4043e16a2a538458ce20e35b0f8",
+      "github_blob_sha": "5d68b8e4fc68efd819601b5d60af359503238dbd"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbitmux/100M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbitmux/100M.csv",
+      "bytes": 275891,
+      "sha256": "72743a1afb4710ddef0abd4fc1a57e7da476cc4a92ac34ae45df1bf20546e1b1",
+      "github_blob_sha": "b28a7fe4f1e02330acbe218083a4ea4b1156c752"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbitmux/100ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbitmux/100ohm.csv",
+      "bytes": 275344,
+      "sha256": "540a76df4f3a13136bd771613bc75f8894acda697fb5d2f9c3ef67e955631f6d",
+      "github_blob_sha": "e8db1e7cde3612915316279172c3f0298d9db100"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbitmux/10M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbitmux/10M.csv",
+      "bytes": 275334,
+      "sha256": "f671eafc1336606864c5ee95b803cf35667ae0a45bd18987689e4ef698c98d8a",
+      "github_blob_sha": "68220e8a9e17850bda536b2489034de9a15ad4c6"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbitmux/1G.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbitmux/1G.csv",
+      "bytes": 275935,
+      "sha256": "31b38cee3ab189bfdb32b02457dc2dcc97105630894dc5a0870b03d85830adae",
+      "github_blob_sha": "0c95483962e96d91e6688085c2e72b25e12f98e2"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbitmux/1M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbitmux/1M.csv",
+      "bytes": 284165,
+      "sha256": "0f7698c32e3d73734fbe6006bd3c947b5e1e7ab5083c7a84f61cfd87dfe80fee",
+      "github_blob_sha": "3dcbda377df58f43931d3eec6bc027581750bf58"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/1stbitmux/5ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/1stbitmux/5ohm.csv",
+      "bytes": 25533384,
+      "sha256": "d15cff538860ddccb90990945e1081261ff0cc079031d75eb27d3e662438576c",
+      "github_blob_sha": "0b2e76895698712bf66252a8600a8f317d3818c1"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/3rdbitand/100000ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/3rdbitand/100000ohm.csv",
+      "bytes": 271694,
+      "sha256": "4b34f0b39e8249ca57e7b0489d599d3041f3c9d42a2246cf2c624d5b2f2ae488",
+      "github_blob_sha": "9b70a34e3f8525ccbdda7473138bdfd92407e9f9"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/3rdbitand/10000ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/3rdbitand/10000ohm.csv",
+      "bytes": 271795,
+      "sha256": "8939cc7ea3c1a37ad8bbde4677e9c9a1cb8fead7b97f563da319298d1780392c",
+      "github_blob_sha": "9d76716474f6cb9403394219f859cb9d5623e272"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/3rdbitand/1000ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/3rdbitand/1000ohm.csv",
+      "bytes": 259687,
+      "sha256": "0f1bf0a48d580f02b40d1fd965e7788c6f167b281221b26535907c6da18cfe7d",
+      "github_blob_sha": "5a75323103343fc7ffc0c746a368020669554015"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/3rdbitand/100M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/3rdbitand/100M.csv",
+      "bytes": 219447,
+      "sha256": "a705f8f1701f69365d96b98df76232d7c2d70d9b6c6b11564eefcc77d03eafe6",
+      "github_blob_sha": "89977047a08017601bfb131c23ef94ea3a2e2a85"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/3rdbitand/100ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/3rdbitand/100ohm.csv",
+      "bytes": 262088,
+      "sha256": "07eb5d742d8104473d35d340d930ad14fba9a542bbfae1374580cf66d4192350",
+      "github_blob_sha": "0ef2bf6379038e6212bcfc2858d786db5c236f48"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/3rdbitand/10M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/3rdbitand/10M.csv",
+      "bytes": 219583,
+      "sha256": "aa23cec624967b3f1281c348afe0d570d74c698cb8d7fa1183d3f4e52e8ae107",
+      "github_blob_sha": "c6515f4672c5dcf5e351db32255baaf9bdb96ef2"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/3rdbitand/1G.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/3rdbitand/1G.csv",
+      "bytes": 219668,
+      "sha256": "1cdeb1f687ba02cbb0e9bace9dc9567e961d2c5841661788f51523e861db47b7",
+      "github_blob_sha": "e57de20c9baef9e29259f316ca062c677bad5dbe"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/3rdbitand/1M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/3rdbitand/1M.csv",
+      "bytes": 231629,
+      "sha256": "790baa273de1988ab2729075943d25eb0be7c94e93c6519f1fa30bf7f09d00a8",
+      "github_blob_sha": "fba874f5c76f326ec89aaf6ac361b554b67d95a8"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/3rdbitand/5ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/3rdbitand/5ohm.csv",
+      "bytes": 27124938,
+      "sha256": "3f57868af205771aa334f2515af674b25e19d8df9f66d16c29cc42bd0feb72c4",
+      "github_blob_sha": "85cc23dea0ec2c2f9c786933a86a0ac33413c2c1"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitand/10000.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitand/10000.csv",
+      "bytes": 276678,
+      "sha256": "a07110a9c3cd74e88a072c1a5e0c850a5eb22e726a273e1329db94104dbce1ae",
+      "github_blob_sha": "effc9f4b1905328f563f734537e7aa3275554724"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitand/100000.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitand/100000.csv",
+      "bytes": 276343,
+      "sha256": "140e14a46e664ba19ba4928834beea79b5058af6dc101660bbf8d35a6d556bd5",
+      "github_blob_sha": "d9f009f89d78bdc075c804d6830f4ce3fd104c3a"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitand/1000ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitand/1000ohm.csv",
+      "bytes": 276724,
+      "sha256": "51d390318ab98714bcb09220d99b49d66fa1fee49b569866862aea81b63141a8",
+      "github_blob_sha": "7e34e306885e6c565f3cbc53bbaa742ff016674e"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitand/100M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitand/100M.csv",
+      "bytes": 243202,
+      "sha256": "55c07d7c67a420085d6a106d25ea9621996ca7cea9d2cd9dd2d431528c7b87fd",
+      "github_blob_sha": "780f881d02ac6feed726a3ef30d8b7f6291a870b"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitand/100ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitand/100ohm.csv",
+      "bytes": 276316,
+      "sha256": "9336063c40ed8eab3a03ebe6b1fd1a33bb4fda593aed488ba37021c21e8c8a0f",
+      "github_blob_sha": "824583a641cc9409f1023f2b485ffc56a33f7a32"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitand/10M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitand/10M.csv",
+      "bytes": 243318,
+      "sha256": "fd31494ce5c378cda7406fbf1c83aa21cb6df741774c711b7aae0d281328e5c8",
+      "github_blob_sha": "015abf5d648aa827ca1e9498e678c47a7c3072c5"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitand/1G.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitand/1G.csv",
+      "bytes": 242863,
+      "sha256": "9250f4ba33033034d4d393c19aad6425b2128af379f4aab905698ac5f24a8ee4",
+      "github_blob_sha": "238ef387dca566da166a0dd550c23aea892a1cc0"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitand/1M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitand/1M.csv",
+      "bytes": 263866,
+      "sha256": "96486f1f4fc162e15b38a82256cbc667906e5f0ea8e992d7d21f813a0924a14b",
+      "github_blob_sha": "27c2f48f34f7e35e214831aad055c5f691a03dae"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitand/5ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitand/5ohm.csv",
+      "bytes": 27107152,
+      "sha256": "024be36345522f65722c02a98d7bfeb91bf33338d6877fda91cef9d6ace3b10f",
+      "github_blob_sha": "e20f321c476a25a139eb3861db27e5e5b8b67669"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitmux/10000.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitmux/10000.csv",
+      "bytes": 277220,
+      "sha256": "c57c8f28d7860fd5dc4bf5d2e99ca22ad1cc396c44bbc5acaa5dce2beaa6963c",
+      "github_blob_sha": "bdde1f4aeb78cd830185cd0453bff61a71c889d0"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitmux/100000.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitmux/100000.csv",
+      "bytes": 282717,
+      "sha256": "68795959732f46d3d2149d09a3f8b0d2e275d99261e3bcf9d427e498e69e63bc",
+      "github_blob_sha": "6bb2b8247191fabc325266b188d671f56938ce48"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitmux/1000ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitmux/1000ohm.csv",
+      "bytes": 277769,
+      "sha256": "ae7f01e1b4c3313156183a39d6582677984a2cf52e2d779cdf687a3ee8ff7b0e",
+      "github_blob_sha": "3de8d07312ecb5b471845c8b8f712ce364ac6d7b"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitmux/100M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitmux/100M.csv",
+      "bytes": 276089,
+      "sha256": "b604ea4cd3a02b2bc227720030111dcbba414d3c587b0c61d052acbec3efae0e",
+      "github_blob_sha": "0687bfe0e867366119e3775cf756ad3ab512284d"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitmux/100ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitmux/100ohm.csv",
+      "bytes": 276993,
+      "sha256": "a2a79e12db5e59520d53ad63d96c5cfd957c675c1ecf3dbf9dd3c84bce46943e",
+      "github_blob_sha": "7c25e28fc3b80cbac21c9a20065b4e9e9dfe7712"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitmux/10M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitmux/10M.csv",
+      "bytes": 278450,
+      "sha256": "ac01e3bc2a944fc33cf94028bdda4207ef7eaef6b90af06b80225dfa6f857f05",
+      "github_blob_sha": "c626f8b0aaeb106d924330394b7b5db06366e64f"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitmux/1G.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitmux/1G.csv",
+      "bytes": 276052,
+      "sha256": "6d0065c9261cea19b214568adcb98d84e165c0515ecdb96c7d006ff2e1800e83",
+      "github_blob_sha": "987c8b915489226134834cca7b6c73705c6d2426"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitmux/1M.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitmux/1M.csv",
+      "bytes": 278167,
+      "sha256": "34bc5b30e323a0b87c7b70b3cb1c178a1b7b6b4a6082d02670c397cfcc18528f",
+      "github_blob_sha": "44ce22096631da62de3a9748fce9c9f13b4b1fc5"
+    },
+    {
+      "relative_path": "ADC/RAW/shorttrans/4thbitmux/5ohm.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/shorttrans/4thbitmux/5ohm.csv",
+      "bytes": 27058931,
+      "sha256": "cccdcc40d1ab073885775fdbad8f5f9138e188038ad1a2fbdc57175111645bfe",
+      "github_blob_sha": "8c19856dfc0acbfa765d175d567e56487eec1c6a"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/-10C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/-10C.csv",
+      "bytes": 288148,
+      "sha256": "901cd3f52309393424e00ddd315a9944e06963848730b2aee8b741bf1672c12e",
+      "github_blob_sha": "3b961753ff46a82fe39cbb139a657166ad283418"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/-15C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/-15C.csv",
+      "bytes": 289207,
+      "sha256": "6c52c180466623c34fbe97e388170a8a144599865fa44e594a6f0539599a9a7f",
+      "github_blob_sha": "64aea62eaab1199aedb2fa3a66987e3f795c32d4"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/-20C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/-20C.csv",
+      "bytes": 291294,
+      "sha256": "ea6dd76b6c672476182afd2ac481fb7b7e4ca09edf400a3f0aa4fa82dc4e37ae",
+      "github_blob_sha": "9999a6cb08301e6234ad55b6dcec0a4a4371dbed"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/-25C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/-25C.csv",
+      "bytes": 294093,
+      "sha256": "283627b4dddfe621240e8d53c97f20430cc0eacb3ffa11791d160a86a0aae908",
+      "github_blob_sha": "00d2852ef6770d7dfc3f756334a85934a25b899a"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/-30C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/-30C.csv",
+      "bytes": 293210,
+      "sha256": "6dec0d9efde18d5d5fa3f8107263cbc634ad583f6b8ff2cbcc79888c4af7951a",
+      "github_blob_sha": "3e50d4e3b670553be1ed41d8497ee8cea7cac7f3"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/-35C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/-35C.csv",
+      "bytes": 293020,
+      "sha256": "71c9fcc6b3125fa6f9c9253422e0376ecaaad866935c5263bc192397eba506a1",
+      "github_blob_sha": "2db86f5535145e36aca256fae36a27fc4eb2426e"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/-40C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/-40C.csv",
+      "bytes": 297636,
+      "sha256": "9472e21fa6b0bc1804a6ceb4f868fb065bf62ea4de7993147eb05ac0737c1eec",
+      "github_blob_sha": "71e6cd82ea9b745b6911b6e985d350f1b643c655"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/-5C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/-5C.csv",
+      "bytes": 284709,
+      "sha256": "9401315f5cb84e788a4f39efc148ea1a6915ccb0b9929fe151d4d30c8fb06c24",
+      "github_blob_sha": "2ad0ba95be9f71117f5ed7519cf6e57ea7b41079"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/0C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/0C.csv",
+      "bytes": 287239,
+      "sha256": "b6b590db4d7d8cf617f50095afb418b1d19b3d77ae07b2a2c1e319570d16683a",
+      "github_blob_sha": "ee276d51d441b78f9f270d179b90f7354139a6a5"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/100C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/100C.csv",
+      "bytes": 259753,
+      "sha256": "c8214b3112a132edc2fe36ef41428897787489584cf6468f873fc6df049209fa",
+      "github_blob_sha": "6e5cf3b4f6783add36e975050d53c8b98c961de6"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/105C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/105C.csv",
+      "bytes": 257754,
+      "sha256": "cef3f882519b3ea73c8e5bc2a17ddf9ff5ab03985366c6dac53bcc66d7295fc8",
+      "github_blob_sha": "38d48100da44eac3a1e05fc4641430b1f0e0b65e"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/10C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/10C.csv",
+      "bytes": 285072,
+      "sha256": "2dc3649ef99d8df002a96078ab1fe56bdfcfe4a832c6c168fb60751077be2b08",
+      "github_blob_sha": "6cc9187f2d708d20ad849e7f8f91876f28617878"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/110C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/110C.csv",
+      "bytes": 257240,
+      "sha256": "9622ef4f8f4d74b72e55a495c807defc471635fd2bb7ba5536651948299acbdc",
+      "github_blob_sha": "7752ac3d0dd70cddaaa5d2916d3468eb888c5c65"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/115C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/115C.csv",
+      "bytes": 255434,
+      "sha256": "ac518e7846935bf9743f2592960ebcd04fc4e008f3c09c7ba4bb3cbc3aa55bb5",
+      "github_blob_sha": "fab636277ef76ff55ec30856275d186800cf404d"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/120C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/120C.csv",
+      "bytes": 252339,
+      "sha256": "f3332909a3fba679d2e05552e3e655ac8beb4b05597ead10cc2576e06ffa7d16",
+      "github_blob_sha": "6d3a6d8c799490fc1f8e5d8143afcc0e63e85c06"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/125C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/125C.csv",
+      "bytes": 251971,
+      "sha256": "2ffe7180289157565e46e62a7c7b531354b6933cce71b9cb5fb7844f7b5b526e",
+      "github_blob_sha": "24fca5f3c73ef29439300dca23bb8b3d15674901"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/15C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/15C.csv",
+      "bytes": 283975,
+      "sha256": "65f2b3ac64e06871f3af84a3474761b8005bee8440024466656fe23896b1c0e6",
+      "github_blob_sha": "87895a1a1283c7f4b39bdd49ccb9865e8e11ba39"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/20C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/20C.csv",
+      "bytes": 276343,
+      "sha256": "1ea5d1d7ed37f1c017212ae70c43acf84e300201c8c3a6b740e36fafedf56c4f",
+      "github_blob_sha": "ebfa70aecc19ad79afc6a1c4fb847a0bc74a3141"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/25C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/25C.csv",
+      "bytes": 276483,
+      "sha256": "1222563bdfc50151bfac801106191e3d9e5b963856e9ccce9a46078413737bec",
+      "github_blob_sha": "d393419d6f09f0fd7163887a8d85bb81d994f1a0"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/27C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/27C.csv",
+      "bytes": 277721,
+      "sha256": "09a20f59ea8adcff8d12877fe7c399db86ea6f0f8f6c11e6cbd7b0cf31960d9f",
+      "github_blob_sha": "239a9d9be9b55c519db4b97abd4d57b28affc49f"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/30C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/30C.csv",
+      "bytes": 274893,
+      "sha256": "5baf61f1a68cf976fc01951c3c49b5f3add469c9ceab63fe0a3e83532ce50a41",
+      "github_blob_sha": "4ccd59b6d001587c1f2aaf2ed9e18dac009b0641"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/35C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/35C.csv",
+      "bytes": 279978,
+      "sha256": "b6360268fb263e6fb4f7f295ce18324453c7119dc3773f813cfdcd9925c1c1b9",
+      "github_blob_sha": "d83f81db2ca88bf712d2dd549c5219ea826bbba8"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/40C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/40C.csv",
+      "bytes": 277244,
+      "sha256": "08838e6d0aa29438ef34b2a9a9f383262e10209aea0a98c2123c2176219187e0",
+      "github_blob_sha": "7e91014c0d46bccdb8f4763a1770028d81f3691d"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/45C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/45C.csv",
+      "bytes": 276372,
+      "sha256": "d6aefa0d3a330a1f9b361a5460290abf2923a4e4a933d6da5d047953caa8ccc4",
+      "github_blob_sha": "e990e293c30fc5db1a42d864b1d2913cad81eefd"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/50.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/50.csv",
+      "bytes": 275751,
+      "sha256": "7707161e7e55e9f1633e30f709409a21713417cf118ddabfe4884e2bd865a660",
+      "github_blob_sha": "db64d36cf93c9822569d9fa57dc0a58369500a01"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/55C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/55C.csv",
+      "bytes": 273573,
+      "sha256": "772c77ff7889d889bb3bf77aad78060c041a6d1511bf627f557f57bc220e814c",
+      "github_blob_sha": "91ab5c92f7119472f30be9f249bb4ced1ca812c9"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/5C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/5C.csv",
+      "bytes": 285513,
+      "sha256": "3f42238780c26e6de3d227919a78c65ee46baf40a7436e7a714b6de3928d7e49",
+      "github_blob_sha": "1954025675f615665a47d8df6d6a3b2e1906d9ff"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/60C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/60C.csv",
+      "bytes": 274238,
+      "sha256": "40bc8ae75175160e87e027ba6618401017b39c4f9476bc875200f7c574d3e95d",
+      "github_blob_sha": "2f6fcdb777e18d07d4b937bcc0647f89abeb0ee3"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/65C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/65C.csv",
+      "bytes": 270620,
+      "sha256": "7a55daad294ff10c0540af57bdcdb27119293debd9c70c2ad0274aa231a5da4d",
+      "github_blob_sha": "850a4fb8aefda964bfbea22b86b7e3e94ec7f556"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/70C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/70C.csv",
+      "bytes": 267206,
+      "sha256": "6d507a1178658c0edb9622388247ae7d07b629a0c7583a97d4ffb93315ea5680",
+      "github_blob_sha": "d72f23400e726bc5e3a453c76b15c5e91c0f6660"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/75C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/75C.csv",
+      "bytes": 265459,
+      "sha256": "385b4dfef900796b9262df6d1962b1b0ecc7de10823daf4ac02288e732f61c90",
+      "github_blob_sha": "7a1cee67a2d1487827a070713ef5c2d5ed07cb4f"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/80C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/80C.csv",
+      "bytes": 264056,
+      "sha256": "2965b90672ca9d4d5e5b688d69764f797c66a9ed824a98eb85a1e3b0b46a36e8",
+      "github_blob_sha": "369bd5ffa2e1e84d19795f27e086c3c710caa059"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/85C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/85C.csv",
+      "bytes": 263454,
+      "sha256": "4e0b94423b693faf28d83204ae7d9f819312c9dd6d7c4818c7d12e61068b146f",
+      "github_blob_sha": "b107bdbfeb14c85cf307cfb8441e67ce6c93c758"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/90C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/90C.csv",
+      "bytes": 259862,
+      "sha256": "b25f464aca06262d1de904d6a6b495d89cd5b2a55ee1db69f3675f54e6d022d2",
+      "github_blob_sha": "9f3053b3371acf4c9028f685f021f0e52b8a38cd"
+    },
+    {
+      "relative_path": "ADC/RAW/tempsweep/Non_Anomalous/95C.csv",
+      "url": "https://raw.githubusercontent.com/TIES-Lab/AMS-Anomaly_dataset/c417543f5d29f932105b9f35fb8b1ce04891e693/ADC/RAW/tempsweep/Non_Anomalous/95C.csv",
+      "bytes": 259107,
+      "sha256": "e8c942c71402691fc06dd9addbd74987ccb4c0fa0febf81e5c4e3014a305fe99",
+      "github_blob_sha": "eeec81ec2f1ed411d68bfc3875a881a3526a1c3b"
+    }
+  ]
+}
